@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/alten_zephyr_reporter_3/alten_zephyr_reporter_3.iml" filepath="$PROJECT_DIR$/alten_zephyr_reporter_3/alten_zephyr_reporter_3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/alten_zephyr_reporter_3_source.iml" filepath="$PROJECT_DIR$/.idea/alten_zephyr_reporter_3_source.iml" />
+    </modules>
+  </component>
+</project>

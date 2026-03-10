@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Maven: com.testsigma:testsigma-java-sdk:1.2.24_cloud">
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/com/testsigma/testsigma-java-sdk/1.2.24_cloud/testsigma-java-sdk-1.2.24_cloud.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$MAVEN_REPOSITORY$/com/testsigma/testsigma-java-sdk/1.2.24_cloud/testsigma-java-sdk-1.2.24_cloud-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$MAVEN_REPOSITORY$/com/testsigma/testsigma-java-sdk/1.2.24_cloud/testsigma-java-sdk-1.2.24_cloud-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
